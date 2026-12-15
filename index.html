@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><title>Excalibur BCR</title><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="canonical" href="https://www.excalibur-bcr.nl/en/"><link rel="alternate" hreflang="en" href="https://www.excalibur-bcr.nl/en/"><link rel="alternate" hreflang="nl" href="https://www.excalibur-bcr.nl/nl/"><link rel="alternate" hreflang="pl" href="https://www.excalibur-bcr.nl/pl/"><link rel="alternate" hreflang="x-default" href="https://www.excalibur-bcr.nl/en/"><script>
+      (function () {
+        const langs = navigator.languages || [navigator.language || 'en'];
+        let pick = 'en';
+        for (let i = 0; i < langs.length; i++) {
+          const b = String(langs[i]).toLowerCase().split('-')[0];
+          if (b === 'en' || b === 'nl' || b === 'pl') {
+            pick = b;
+            break;
+          }
+        }
+        location.replace('/excalibur-bcr-preview/' + pick + '/');
+      })();
+    </script><noscript><meta http-equiv="refresh" content="0; url=/excalibur-bcr-preview/en/"></noscript></head><body><p><a href="/excalibur-bcr-preview/en/">English</a> · <a href="/excalibur-bcr-preview/nl/">Nederlands</a> · <a href="/excalibur-bcr-preview/pl/">Polski</a></p></body></html>
